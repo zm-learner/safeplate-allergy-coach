@@ -1,0 +1,39 @@
+name: SafePlate AgentOps CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-agentops:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: uv sync --dev
+
+      - name: Lint with Ruff
+        run: uv run ruff check safeplate_agent eval tests server.py
+
+      - name: Run unit and integration tests
+        run: uv run pytest -v
+
+      - name: Run deterministic golden evaluation gate
+        run: uv run python eval/run_eval.py
+
+      - name: Validate Terraform formatting
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_wrapper: false
+
+      - name: Check Terraform fmt
+        run: terraform -chdir=terraform fmt -check -recursive

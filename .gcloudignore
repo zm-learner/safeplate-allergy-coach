@@ -1,0 +1,13 @@
+.git/
+.gitignore
+.venv/
+uv.lock
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.env
+.env.*
+data/*.db*
+terraform/
+tests/

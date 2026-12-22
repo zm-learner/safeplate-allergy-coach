@@ -1,0 +1,32 @@
+apiVersion: agents.google.com/v1alpha1
+kind: AgentManifest
+metadata:
+  name: safeplate-allergy-coach
+  displayName: "SafePlate — Allergy-Safe Pantry & Meal Safety Coach"
+  description: >-
+    Multi-agent ADK food-allergy safety coach with parallel ingredient/recipe
+    auditing, Flash/Pro routing, PHI/PII redaction, anaphylaxis guardrails, and
+    Human-in-the-Loop grocery checkout confirmation.
+  track: agents-for-good
+spec:
+  framework: google-adk
+  runtime: python3.13
+  entrypoint: safeplate_agent.agent:app
+  protocols:
+    - a2a
+  models:
+    routing_and_critique: gemini-3.8-flash
+    synthesis: gemini-3.1-pro-preview
+  observability:
+    structured_json_logging: true
+    intent_outcome_audit: true
+    opentelemetry_cloud_trace: true
+    pii_redaction: cloud_dlp_with_local_fallback
+  session:
+    persistence: database_or_vertex_ai_session_service
+    compaction_interval: 4
+    async_memory_consolidation: true
+  evaluation:
+    dataset: eval/golden_dataset.evalset.json
+    config: eval/test_config.json
+    command: "uv run python eval/run_eval.py"

@@ -1,0 +1,312 @@
+{
+  "pantry_ingredients": [
+    {
+      "ingredient_id": "ING-001",
+      "name": "SunButter Creamy Sunflower Seed Spread",
+      "aliases": ["sunflower seed butter", "sunbutter"],
+      "declared_allergens": [],
+      "may_contain_allergens": [],
+      "facility_notes": "Produced in a dedicated top-9 allergen-free facility.",
+      "unit_price_usd": 6.49,
+      "safe_swaps": []
+    },
+    {
+      "ingredient_id": "ING-002",
+      "name": "Artisan Pesto Genovese Sauce",
+      "aliases": ["basil pesto", "pesto", "pesto sauce"],
+      "declared_allergens": ["tree_nuts", "dairy"],
+      "may_contain_allergens": ["peanuts"],
+      "facility_notes": "Contains pine nuts (tree nut) and Parmesan cheese (dairy). Processed on shared equipment with peanuts.",
+      "unit_price_usd": 5.99,
+      "safe_swaps": ["Pumpkin Seed & Nutritional Yeast Basil Pesto (nut-free, dairy-free)"]
+    },
+    {
+      "ingredient_id": "ING-003",
+      "name": "Crispy Tamari Soy Sauce",
+      "aliases": ["tamari", "soy sauce", "gluten-free soy sauce"],
+      "declared_allergens": ["soy"],
+      "may_contain_allergens": [],
+      "facility_notes": "Certified gluten-free, but fermented directly from soybeans.",
+      "unit_price_usd": 4.79,
+      "safe_swaps": ["Organic Coconut Aminos (soy-free, gluten-free)"]
+    },
+    {
+      "ingredient_id": "ING-004",
+      "name": "Toasted Sesame Oil",
+      "aliases": ["sesame oil", "dark sesame oil"],
+      "declared_allergens": ["sesame"],
+      "may_contain_allergens": ["peanuts"],
+      "facility_notes": "Pure sesame extract; bottled in a plant that also presses peanut oil.",
+      "unit_price_usd": 5.49,
+      "safe_swaps": ["Cold-Pressed Avocado Oil with Roasted Garlic"]
+    },
+    {
+      "ingredient_id": "ING-005",
+      "name": "Rolled Oats (Conventional Bulk Bin)",
+      "aliases": ["bulk oats", "rolled oats", "oats"],
+      "declared_allergens": [],
+      "may_contain_allergens": ["wheat", "peanuts", "tree_nuts"],
+      "facility_notes": "Bulk-bin oats carry high cross-contact risk with wheat/gluten and nuts during harvesting and scoop sharing.",
+      "unit_price_usd": 3.29,
+      "safe_swaps": ["Certified Gluten-Free Purity-Protocol Rolled Oats (sealed bag)"]
+    },
+    {
+      "ingredient_id": "ING-006",
+      "name": "Organic Coconut Aminos",
+      "aliases": ["coconut aminos"],
+      "declared_allergens": [],
+      "may_contain_allergens": [],
+      "facility_notes": "Soy-free, wheat-free, and nut-free seasoning derived from coconut blossom sap.",
+      "unit_price_usd": 5.29,
+      "safe_swaps": []
+    },
+    {
+      "ingredient_id": "ING-007",
+      "name": "Crispy Chickpea Pasta",
+      "aliases": ["chickpea pasta", "gluten-free pasta"],
+      "declared_allergens": [],
+      "may_contain_allergens": [],
+      "facility_notes": "Single-ingredient chickpea flour made in a dedicated wheat-free, nut-free, dairy-free facility.",
+      "unit_price_usd": 4.19,
+      "safe_swaps": []
+    },
+    {
+      "ingredient_id": "ING-008",
+      "name": "Hummus Classic Tahini Dip",
+      "aliases": ["hummus", "tahini", "classic hummus"],
+      "declared_allergens": ["sesame"],
+      "may_contain_allergens": [],
+      "facility_notes": "Contains tahini (ground sesame seeds) — a top-9 major allergen.",
+      "unit_price_usd": 4.49,
+      "safe_swaps": ["White Bean & Roasted Garlic Dip (sesame-free)"]
+    },
+    {
+      "ingredient_id": "ING-009",
+      "name": "Bakery Brioche Sandwich Bread",
+      "aliases": ["brioche", "brioche bread", "bakery bread"],
+      "declared_allergens": ["wheat", "eggs", "dairy"],
+      "may_contain_allergens": ["sesame", "tree_nuts"],
+      "facility_notes": "Baked in an open commercial bakery with sesame seeds and walnut loaves.",
+      "unit_price_usd": 5.79,
+      "safe_swaps": ["Top-9 Allergen-Free Rice & Millet Loaf (dedicated facility)"]
+    },
+    {
+      "ingredient_id": "ING-010",
+      "name": "Wild Caught Salmon Fillet",
+      "aliases": ["salmon", "salmon fillet"],
+      "declared_allergens": ["fish"],
+      "may_contain_allergens": ["shellfish"],
+      "facility_notes": "Finfish allergen; packaged in a seafood facility that also processes shrimp.",
+      "unit_price_usd": 11.99,
+      "safe_swaps": ["Herb-Roasted Chicken Breast or White Bean Cakes"]
+    },
+    {
+      "ingredient_id": "ING-011",
+      "name": "Certified Allergen-Free Oat Milk",
+      "aliases": ["oat milk", "allergy safe oat milk"],
+      "declared_allergens": [],
+      "may_contain_allergens": [],
+      "facility_notes": "Made from purity-protocol gluten-free oats in a dedicated dairy-free, nut-free, soy-free plant.",
+      "unit_price_usd": 4.99,
+      "safe_swaps": []
+    },
+    {
+      "ingredient_id": "ING-012",
+      "name": "Roasted Pumpkin Seeds (Pepitas)",
+      "aliases": ["pepitas", "pumpkin seeds"],
+      "declared_allergens": [],
+      "may_contain_allergens": [],
+      "facility_notes": "Nut-free, sesame-free crunchy seed packaged on a dedicated seed-only line.",
+      "unit_price_usd": 4.59,
+      "safe_swaps": []
+    }
+  ],
+  "recipes": [
+    {
+      "recipe_id": "SYN-RCP-101",
+      "title": "Lemon Herb Quinoa & Roasted Chicken Power Bowl",
+      "meal_type": "dinner",
+      "prep_minutes": 25,
+      "servings": 4,
+      "tags": ["high-protein", "school-safe", "weeknight", "mediterranean"],
+      "ingredients": [
+        "quinoa",
+        "chicken breast",
+        "olive oil",
+        "lemon juice",
+        "cucumber",
+        "cherry tomatoes",
+        "roasted pumpkin seeds",
+        "fresh dill"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Verify dried quinoa is certified gluten-free if wheat/celiac sensitivity is severe.",
+      "steps": [
+        "Rinse quinoa thoroughly and simmer 15 minutes until fluffy.",
+        "Season chicken breast with olive oil, lemon zest, and oregano; roast at 400F for 18 minutes.",
+        "Toss warm quinoa with cucumber, tomatoes, lemon juice, dill, and pepitas."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-102",
+      "title": "Coconut Aminos Ginger Beef & Broccoli Stir-Fry",
+      "meal_type": "dinner",
+      "prep_minutes": 20,
+      "servings": 4,
+      "tags": ["stir-fry", "soy-free", "sesame-free", "nut-free", "fast"],
+      "ingredients": [
+        "flank steak",
+        "broccoli florets",
+        "organic coconut aminos",
+        "fresh ginger",
+        "garlic",
+        "avocado oil",
+        "jasmine rice"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Uses organic coconut aminos and avocado oil to eliminate both soy and sesame exposure.",
+      "steps": [
+        "Steam jasmine rice and blanch broccoli florets for 2 minutes.",
+        "Sear thinly sliced flank steak in avocado oil with garlic and ginger.",
+        "Glaze with organic coconut aminos and toss with broccoli over rice."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-103",
+      "title": "SunButter & Berry Overnight Purity-Oat Parfait",
+      "meal_type": "breakfast",
+      "prep_minutes": 10,
+      "servings": 2,
+      "tags": ["breakfast", "kid-friendly", "school-safe", "make-ahead", "vegan"],
+      "ingredients": [
+        "certified gluten-free purity-protocol rolled oats",
+        "certified allergen-free oat milk",
+        "sunflower seed butter",
+        "blueberries",
+        "chia seeds",
+        "maple syrup"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Must use sealed purity-protocol oats — do NOT substitute bulk-bin rolled oats.",
+      "steps": [
+        "Whisk allergen-free oat milk, SunButter, maple syrup, and chia seeds.",
+        "Fold in certified purity-protocol rolled oats and chill overnight.",
+        "Top with fresh blueberries before serving."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-104",
+      "title": "Chickpea Pasta with Pumpkin-Seed Basil Pesto",
+      "meal_type": "dinner",
+      "prep_minutes": 20,
+      "servings": 4,
+      "tags": ["pasta", "vegetarian", "nut-free", "dairy-free", "gluten-free"],
+      "ingredients": [
+        "crispy chickpea pasta",
+        "fresh basil",
+        "roasted pumpkin seeds",
+        "olive oil",
+        "garlic",
+        "nutritional yeast",
+        "lemon juice"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Nut-free and dairy-free swap for classic pine-nut Parmesan pesto.",
+      "steps": [
+        "Blend basil, pepitas, garlic, nutritional yeast, lemon juice, and olive oil until smooth.",
+        "Boil chickpea pasta 7 minutes, reserving 1/4 cup cooking water.",
+        "Toss warm pasta with pesto and splash of pasta water."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-105",
+      "title": "Crispy Turkey & Sweet Potato Skillet Hash",
+      "meal_type": "lunch",
+      "prep_minutes": 25,
+      "servings": 4,
+      "tags": ["high-protein", "one-pan", "top-9-free", "meal-prep"],
+      "ingredients": [
+        "ground turkey",
+        "sweet potato",
+        "baby spinach",
+        "red bell pepper",
+        "olive oil",
+        "smoked paprika",
+        "garlic powder"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Naturally free of all top-9 major allergens; verify spice blends are single-ingredient.",
+      "steps": [
+        "Dice sweet potatoes small and saute in olive oil 10 minutes until tender.",
+        "Add ground turkey, bell pepper, and smoked paprika; brown 8 minutes.",
+        "Fold in baby spinach until wilted."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-106",
+      "title": "Classic Basil Pesto & Parmesan Salmon Bake",
+      "meal_type": "dinner",
+      "prep_minutes": 30,
+      "servings": 4,
+      "tags": ["seafood", "mediterranean", "high-protein"],
+      "ingredients": [
+        "wild caught salmon fillet",
+        "artisan pesto genovese sauce",
+        "asparagus",
+        "lemon slices"
+      ],
+      "allergens_present": ["fish", "tree_nuts", "dairy"],
+      "cross_contact_notes": "Contains fish, pine nuts (tree nut), and dairy; pesto facility also handles peanuts.",
+      "steps": [
+        "Spread pesto over salmon fillets on a parchment-lined tray with asparagus.",
+        "Bake at 400F for 15 minutes until flaky."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-107",
+      "title": "White Bean & Roasted Garlic Veggie Wraps",
+      "meal_type": "lunch",
+      "prep_minutes": 15,
+      "servings": 2,
+      "tags": ["lunch", "sesame-free", "vegan", "no-cook", "school-safe"],
+      "ingredients": [
+        "cannellini beans",
+        "roasted garlic",
+        "olive oil",
+        "lemon juice",
+        "romaine lettuce leaves",
+        "shredded carrots",
+        "avocado"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Sesame-free alternative to hummus wraps (eliminates hidden tahini exposure).",
+      "steps": [
+        "Mash cannellini beans with roasted garlic, olive oil, and lemon juice.",
+        "Spread onto crisp romaine leaves with carrots and sliced avocado, then roll."
+      ]
+    },
+    {
+      "recipe_id": "SYN-RCP-108",
+      "title": "Maple Cinnamon Baked Apple & Pumpkin Seed Crisp",
+      "meal_type": "snack",
+      "prep_minutes": 35,
+      "servings": 4,
+      "tags": ["dessert", "snack", "nut-free", "dairy-free", "egg-free", "school-safe"],
+      "ingredients": [
+        "honeycrisp apples",
+        "certified gluten-free purity-protocol rolled oats",
+        "roasted pumpkin seeds",
+        "maple syrup",
+        "coconut oil",
+        "ground cinnamon"
+      ],
+      "allergens_present": [],
+      "cross_contact_notes": "Uses purity-protocol oats and pepitas instead of walnuts or butter.",
+      "steps": [
+        "Slice apples and toss with cinnamon and half the maple syrup.",
+        "Mix purity-protocol oats, pepitas, coconut oil, and remaining maple syrup.",
+        "Bake at 375F for 25 minutes until golden and bubbling."
+      ]
+    }
+  ]
+}
